@@ -15,3 +15,5 @@ Our procedure:
 ## Meeting minutes log
 
 You can find a log of our meeting minutes [here](https://github.com/rust-lang/funding/tree/main/md/minutes).
+
+If there are no meeting minutes, the meeting likely did not happen that week.
